@@ -1,0 +1,54 @@
+ASSIGNMENT - 6
+Q.1
+/etc -> stores system settings and configuration files
+/home -> stores personal folders of users
+/var -> stores log file and other changing data
+/usr -> stores applications and useful programs
+/bin -> contains basic Linux commands
+/sbin -> contains commands used for system configuration
+/tmp -> stores temporary files
+
+
+Q.2
+Why should root SSH login be disabled?
+-->Root SSH login should be disabled because the root user has full control over the system. Disabling it helps prevent unauthorized access and keeps the system safe.
+
+
+Q.3
+1. What is a service in Linux?
+-->A service is a program that runs in the background and performs different tasks, such as SSH, networking and database management.
+
+2. Difference between start and enable:
+Start-->starts the service immediately. systemctl start ssh	
+Enable-->makes the service start automatically when system starts. systemctl enable ssh
+
+
+Q.4
+1. Explain r, w and x.
+r – Read: allows users to view files or list directory content
+w – Write: allows users to make changes to files or directories
+x – Execute: allows users to run file or enter directories
+
+2. What happens if permissions are set to 777?
+-->if permissions are set to 777, all users can read, write and execute files. This may create security problems.
+
+3. How do permissions help in securing data?
+-->Permissions help protect data by controlling who can access, change or execute files and directories.
+
+
+Q.5
+--> user1:x:1001:1001:,,,:/home/user1:/bin/bash
+Explanation
+user1-->Username
+x-->Password information
+1001-->UID
+1001-->GID
+Empty(,,,)-->User information
+/home/user1-->Home directory
+/bin/bash-->Login shell
+
+1. What does the x field indicate?
+-->The x field means that the password information is stored separately in the /etc/shadow file.
+
+2. Why are passwords not stored in /etc/passwd?
+-->Passwords are stored separately in /etc/shadow for better security. The /etc/passwd file can be viewed by all users, but the /etc/shadow file has limited access.
